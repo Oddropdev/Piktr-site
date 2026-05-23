@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PIKTR.com — Premium Photo, Video, and Creative Brand Asset</title>
+  <meta name="description" content="PIKTR.com is a short, memorable, and highly brandable domain for photo, video, creative tools, marketplaces, and visual content brands. Private acquisition inquiries via NamingVault." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="PIKTR.com" />
+  <meta property="og:description" content="A premium digital asset for photo, video, and creative brands." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://piktr.com/" />
+  <meta name="theme-color" content="#070707" />
+
+  <style>
+    :root {
+      --black: #070707;
+      --ink: #111111;
+      --cream: #fbf8f1;
+      --cream-2: #f2ece1;
+      --muted: #6d675f;
+      --gold: #c9a15a;
+      --gold-dark: #a88345;
+      --line: rgba(18, 18, 18, 0.12);
+      --line-light: rgba(255, 255, 255, 0.16);
+      --white: #ffffff;
+      --max: 1180px;
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.32);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family:
+        Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: geometricPrecision;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .hero {
+      min-height: 92vh;
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      display: flex;
+      flex-direction: column;
+      background: var(--black);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -3;
+      background:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.90) 0%, rgba(0, 0, 0, 0.70) 36%, rgba(0, 0, 0, 0.28) 72%, rgba(0, 0, 0, 0.40) 100%),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.72) 100%),
+        url("https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=2400&q=86") center/cover no-repeat;
+      transform: scale(1.02);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 26%;
+      z-index: -2;
+      background: linear-gradient(180deg, transparent, var(--black));
+    }
+
+    .nav {
+      width: min(var(--max), calc(100% - 56px));
+      margin: 0 auto;
+      padding: 34px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 26px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 1;
+      letter-spacing: 0.18em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 38px;
+      font-size: 15px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .nav-links a {
+      transition: color 180ms ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .hero-inner {
+      width: min(var(--max), calc(100% - 56px));
+      margin: auto auto 0;
+      padding: 86px 0 110px;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 760px;
+      font-size: clamp(66px, 10.8vw, 142px);
+      line-height: 0.94;
+      letter-spacing: -0.075em;
+      font-weight: 650;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .gold-line {
+      width: 74px;
+      height: 2px;
+      background: var(--gold);
+      margin: 34px 0 28px;
+    }
+
+    .hero-copy {
+      max-width: 520px;
+      margin: 0;
+      font-size: clamp(25px, 3.3vw, 39px);
+      line-height: 1.16;
+      letter-spacing: -0.045em;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      margin-top: 48px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 64px;
+      padding: 0 30px;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      font-size: 16px;
+      font-weight: 650;
+      line-height: 1;
+      cursor: pointer;
+      transition:
+        transform 180ms ease,
+        background 180ms ease,
+        color 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: #111;
+      background: linear-gradient(135deg, #f0cd87, #bc8e45);
+      box-shadow: 0 18px 48px rgba(201, 161, 90, 0.24);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #f7d999, #c79a50);
+    }
+
+    .btn-secondary {
+      color: #eacb8b;
+      background: rgba(0, 0, 0, 0.24);
+      border-color: rgba(201, 161, 90, 0.84);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary:hover {
+      border-color: #f0cd87;
+      color: #f0cd87;
+    }
+
+    .content {
+      background: var(--cream);
+      color: var(--ink);
+    }
+
+    .section {
+      width: min(var(--max), calc(100% - 56px));
+      margin: 0 auto;
+      padding: 76px 0;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .label {
+      color: var(--gold-dark);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .small-line {
+      width: 70px;
+      height: 2px;
+      background: var(--gold);
+      margin: 0 auto 32px;
+    }
+
+    h2 {
+      margin: 0 auto;
+      max-width: 780px;
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.055em;
+      font-weight: 650;
+    }
+
+    .subcopy {
+      margin: 22px auto 0;
+      max-width: 660px;
+      color: var(--muted);
+      font-size: 20px;
+      line-height: 1.55;
+    }
+
+    .asset-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0;
+      margin-top: 70px;
+      border-top: 0;
+    }
+
+    .asset-card {
+      min-height: 240px;
+      padding: 0 26px;
+      text-align: center;
+      border-left: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .asset-card:first-child {
+      border-left: 0;
+    }
+
+    .icon {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      margin-bottom: 26px;
+      background:
+        radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.94), rgba(242, 236, 225, 0.85));
+      display: grid;
+      place-items: center;
+      color: var(--gold-dark);
+    }
+
+    .icon svg {
+      width: 42px;
+      height: 42px;
+      stroke-width: 1.65;
+    }
+
+    .asset-card h3 {
+      margin: 0;
+      min-height: 44px;
+      font-size: 16px;
+      line-height: 1.28;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+    }
+
+    .asset-card p {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .contact-section {
+      background:
+        radial-gradient(circle at 15% 20%, rgba(201, 161, 90, 0.12), transparent 30%),
+        linear-gradient(180deg, #f8f2e8, #f1e8d9);
+      border-top: 1px solid rgba(18, 18, 18, 0.08);
+    }
+
+    .contact-wrap {
+      width: min(var(--max), calc(100% - 56px));
+      margin: 0 auto;
+      padding: 68px 0;
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .represented {
+      padding-right: 58px;
+      border-right: 1px solid rgba(18, 18, 18, 0.14);
+    }
+
+    .represented .label,
+    .contact-box .label {
+      margin-bottom: 22px;
+    }
+
+    .wordmark {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(42px, 5vw, 56px);
+      line-height: 1;
+      letter-spacing: -0.055em;
+      color: #111;
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .represented p,
+    .contact-box p {
+      margin: 20px 0 0;
+      font-size: 18px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .site-link {
+      display: inline-block;
+      margin-top: 32px;
+      color: var(--gold-dark);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      border-bottom: 1px solid rgba(168, 131, 69, 0.55);
+      padding-bottom: 6px;
+    }
+
+    .email {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: clamp(25px, 3vw, 36px);
+      line-height: 1.15;
+      letter-spacing: -0.05em;
+      font-weight: 650;
+      word-break: break-word;
+    }
+
+    .contact-button {
+      margin-top: 28px;
+      min-width: 330px;
+    }
+
+    .footer {
+      background: #0a0a0a;
+      color: rgba(255, 255, 255, 0.52);
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      width: min(var(--max), calc(100% - 56px));
+      margin: 0 auto;
+      padding: 24px 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .footer a {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    @media (max-width: 980px) {
+      .asset-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 34px 0;
+      }
+
+      .asset-card:nth-child(odd) {
+        border-left: 0;
+      }
+
+      .contact-wrap {
+        grid-template-columns: 1fr;
+        gap: 44px;
+      }
+
+      .represented {
+        padding-right: 0;
+        border-right: 0;
+        padding-bottom: 44px;
+        border-bottom: 1px solid rgba(18, 18, 18, 0.14);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav,
+      .hero-inner,
+      .section,
+      .contact-wrap,
+      .footer-inner {
+        width: min(var(--max), calc(100% - 32px));
+      }
+
+      .nav {
+        padding: 26px 0;
+        align-items: flex-start;
+      }
+
+      .brand {
+        font-size: 16px;
+      }
+
+      .nav-links {
+        gap: 18px;
+        font-size: 14px;
+      }
+
+      .nav-links a[href="#asset"] {
+        display: none;
+      }
+
+      .hero {
+        min-height: 88vh;
+      }
+
+      .hero-inner {
+        padding: 82px 0 74px;
+      }
+
+      h1 {
+        font-size: clamp(50px, 15vw, 74px);
+        line-height: 0.98;
+        letter-spacing: -0.06em;
+      }
+
+      .hero-copy {
+        font-size: 25px;
+        max-width: 92%;
+      }
+
+      .hero-actions {
+        gap: 14px;
+        margin-top: 38px;
+      }
+
+      .btn {
+        width: 100%;
+        min-height: 58px;
+      }
+
+      .section {
+        padding: 62px 0;
+      }
+
+      .asset-grid {
+        grid-template-columns: 1fr;
+        margin-top: 52px;
+      }
+
+      .asset-card {
+        border-left: 0;
+        border-top: 1px solid var(--line);
+        padding: 30px 0;
+        min-height: auto;
+      }
+
+      .asset-card:first-child {
+        border-top: 0;
+      }
+
+      .asset-card h3 {
+        min-height: 0;
+      }
+
+      .contact-wrap {
+        padding: 56px 0;
+      }
+
+      .contact-button {
+        min-width: 0;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 460px) {
+      .nav-links {
+        gap: 14px;
+      }
+
+      .nav-links a[href="https://namingvault.com"] {
+        display: none;
+      }
+
+      h1 {
+        font-size: clamp(46px, 14.5vw, 64px);
+      }
+
+      .hero-copy {
+        font-size: 22px;
+      }
+
+      h2 {
+        font-size: 32px;
+      }
+
+      .subcopy {
+        font-size: 18px;
+      }
+
+      .wordmark {
+        font-size: 42px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="/" aria-label="PIKTR.com home">PIKTR.COM</a>
+      <div class="nav-links">
+        <a href="#asset">About the Asset</a>
+        <a href="#contact">Contact</a>
+        <a href="https://namingvault.com" target="_blank" rel="noopener noreferrer">NamingVault</a>
+      </div>
+    </nav>
+
+    <section class="hero-inner" aria-labelledby="hero-title">
+      <h1 id="hero-title">PIKTR.<wbr>com</h1>
+      <div class="gold-line" aria-hidden="true"></div>
+      <p class="hero-copy">A premium digital asset for photo, video, and creative brands.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:jaakko@namingvault.com?subject=PIKTR.com%20acquisition%20inquiry&body=Hello%20NamingVault%2C%0A%0AI%20am%20interested%20in%20discussing%20the%20acquisition%20of%20PIKTR.com.%0A%0AName%3A%0ACompany%3A%0APhone%3A%0A%0AThank%20you.">
+          Private acquisition inquiries
+        </a>
+        <a class="btn btn-secondary" href="#contact">Contact NamingVault</a>
+      </div>
+    </section>
+  </header>
+
+  <main class="content">
+    <section class="section center" id="asset" aria-labelledby="asset-title">
+      <div class="label">About the asset</div>
+      <div class="small-line" aria-hidden="true"></div>
+      <h2 id="asset-title">PIKTR.com is a short, memorable, and highly brandable domain.</h2>
+      <p class="subcopy">Ideal for companies building the future of visual content.</p>
+
+      <div class="asset-grid" aria-label="Potential use cases">
+        <article class="asset-card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor">
+              <path d="M15 15l3-5h12l3 5h5a4 4 0 014 4v17a4 4 0 01-4 4H10a4 4 0 01-4-4V19a4 4 0 014-4h5z"/>
+              <circle cx="24" cy="27" r="8"/>
+            </svg>
+          </div>
+          <h3>Photography platforms</h3>
+          <p>Perfect for next-generation photo platforms, portfolios, and communities.</p>
+        </article>
+
+        <article class="asset-card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor">
+              <rect x="6" y="15" width="25" height="20" rx="3"/>
+              <path d="M31 22l11-6v22l-11-6z"/>
+              <circle cx="13" cy="10" r="4"/>
+              <circle cx="24" cy="10" r="4"/>
+            </svg>
+          </div>
+          <h3>Video & media brands</h3>
+          <p>Built for brands creating, sharing, and streaming visual stories.</p>
+        </article>
+
+        <article class="asset-card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor">
+              <path d="M10 38h28"/>
+              <path d="M13 34l3-11 18-18 8 8-18 18-11 3z"/>
+              <path d="M29 10l8 8"/>
+            </svg>
+          </div>
+          <h3>Creative tools & apps</h3>
+          <p>Ideal for SaaS tools and apps that empower creators.</p>
+        </article>
+
+        <article class="asset-card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor">
+              <path d="M24 6l18 10-18 10L6 16 24 6z"/>
+              <path d="M6 24l18 10 18-10"/>
+              <path d="M6 32l18 10 18-10"/>
+            </svg>
+          </div>
+          <h3>Marketplaces & stock</h3>
+          <p>A strong fit for marketplaces, stock libraries, and licensing platforms.</p>
+        </article>
+
+        <article class="asset-card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor">
+              <circle cx="24" cy="24" r="18"/>
+              <path d="M6 24h36"/>
+              <path d="M24 6c5 5 8 11 8 18s-3 13-8 18"/>
+              <path d="M24 6c-5 5-8 11-8 18s3 13 8 18"/>
+            </svg>
+          </div>
+          <h3>Global appeal</h3>
+          <p>Short, easy to say, and meaningful across all languages.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-wrap">
+        <div class="represented">
+          <div class="label">This asset is represented by</div>
+          <p class="wordmark">NamingVault</p>
+          <p>Premium digital assets for brand builders.</p>
+          <a class="site-link" href="https://namingvault.com" target="_blank" rel="noopener noreferrer">NamingVault.com</a>
+        </div>
+
+        <div class="contact-box">
+          <div class="label">Contact</div>
+          <p>Private acquisition inquiries:</p>
+          <a class="email" href="mailto:jaakko@namingvault.com?subject=PIKTR.com%20acquisition%20inquiry&body=Hello%20NamingVault%2C%0A%0AI%20am%20interested%20in%20discussing%20the%20acquisition%20of%20PIKTR.com.%0A%0AName%3A%0ACompany%3A%0APhone%3A%0A%0AThank%20you.">jaakko@namingvault.com</a>
+          <br />
+          <a class="btn btn-primary contact-button" href="mailto:jaakko@namingvault.com?subject=PIKTR.com%20acquisition%20inquiry&body=Hello%20NamingVault%2C%0A%0AI%20am%20interested%20in%20discussing%20the%20acquisition%20of%20PIKTR.com.%0A%0AName%3A%0ACompany%3A%0APhone%3A%0A%0AThank%20you.">Email NamingVault</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>© <span id="year"></span> PIKTR.com</div>
+      <div>Represented by <a href="https://namingvault.com" target="_blank" rel="noopener noreferrer">NamingVault.com</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
